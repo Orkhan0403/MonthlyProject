@@ -1,0 +1,33 @@
+package com.example.monthlyproject;
+
+public abstract class Player {
+    private String name;
+    private int score;
+
+    public Player(String name, int score) {
+        this.name = name;
+        this.score = 0;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getScore() {
+        return score;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setScore(int score) {
+        this.score = score;
+    }
+    public void increaseScore(){
+        this.score++;
+    }
+    public abstract String makeChoice(String[] availableMoves);
+
+
+}
